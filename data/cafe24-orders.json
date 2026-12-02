@@ -542356,6 +542356,7 @@
       "international_shipping_insurance": "0.00",
       "additional_handling_fee": "0.00",
       "eu_customs_fee": "0.00",
+      "customs_duty_fee": "0.00",
       "shipping_type": "A",
       "shipping_type_text": "국내배송",
       "shipping_status": "M",
@@ -542801,6 +542802,7 @@
       ],
       "multiple_addresses": "F",
       "exchange_rate": "1.0000",
+      "presentment_currency": null,
       "first_payment_methods": [
         "prepaid"
       ],
@@ -542895,6 +542897,7 @@
       "international_shipping_insurance": "0.00",
       "additional_handling_fee": "0.00",
       "eu_customs_fee": "0.00",
+      "customs_duty_fee": "0.00",
       "shipping_type": "A",
       "shipping_type_text": "국내배송",
       "shipping_status": "M",
@@ -543076,6 +543079,7 @@
       ],
       "multiple_addresses": "F",
       "exchange_rate": "1.0000",
+      "presentment_currency": null,
       "first_payment_methods": [
         "prepaid"
       ],
@@ -543170,6 +543174,7 @@
       "international_shipping_insurance": "0.00",
       "additional_handling_fee": "0.00",
       "eu_customs_fee": "0.00",
+      "customs_duty_fee": "0.00",
       "shipping_type": "A",
       "shipping_type_text": "국내배송",
       "shipping_status": "M",
@@ -543499,6 +543504,7 @@
       ],
       "multiple_addresses": "F",
       "exchange_rate": "1.0000",
+      "presentment_currency": null,
       "first_payment_methods": [
         "card"
       ],
@@ -543593,6 +543599,7 @@
       "international_shipping_insurance": "0.00",
       "additional_handling_fee": "0.00",
       "eu_customs_fee": "0.00",
+      "customs_duty_fee": "0.00",
       "shipping_type": "A",
       "shipping_type_text": "국내배송",
       "shipping_status": "M",
@@ -544038,6 +544045,7 @@
       ],
       "multiple_addresses": "F",
       "exchange_rate": "1.0000",
+      "presentment_currency": null,
       "first_payment_methods": [
         "card"
       ],
@@ -544921,7 +544929,7 @@
       "sales_amount": 89300.0
     }
   },
-  "last_synced_at": "2026-12-01T06:41:35.266466Z",
+  "last_synced_at": "2026-12-02T04:07:34.678743Z",
   "channel_breakdown": {
     "네이버 페이": {
       "channel": "네이버 페이",
